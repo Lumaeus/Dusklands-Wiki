@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/html; charset=us-ascii" http-equiv="content-type" />
+<link rel="shortcut icon" href="../srd/resource/images/resource/favicon.ico" />
+<title>TEMPLATE INSTRUUCTIONS</title>
+<link rel="stylesheet" type="text/css" href="../srd/resource/style.css" />
+</head>
+<body>
+<table>
+<tr>
+<td>
+<h2>INSTRUCTIONS</h2>
+<table width="100%">
+<tr width="100%">
+<td class="line"></td>
+</tr>
+</table>
+<ol>
+<li><p>Make a folder in the classes folder, named for the book. For example, Complete Divine would get a folder named "baseCd" for base classes and
+"prestigeCd" for prestige classes.</p></li>
+<li><p>Copy the appropriate template into the folder and rename it to the class name. Favored Soul would be named "favoredSoul.html", and use the Baseclass Spellcasting template, and so on.</p></li>
+<li><p>Open the file up, and search and replace all listings of "CLASSNAME" with the class name in caps, "Classname" with the class name
+capitalizes, so that "CLASSNAME" would be "FAVORED SOUL" and "Classname" would be "Favored Soul", and so on.</p></li>
+<li><p>Copy the fluff text for the from the pdf into the line "<<!--  -->p>FLUFF TEXT<<!--  -->/p>", replacing FLUFF TEXT.</p></li>
+<li><p>Put any parts like "BECOMING A CLASSNAME" or "CLASSNAME LORE" in "<<!--  -->h6><<!--  -->/h6>".</p></li>
+<li><p>Add <<!--  -->/p><<!--  -->p> at the start of paragraphs in the fluff text</p></li>
+<li><p>Copy the information for hit dice and alignment into the appropriate lines.</p></li>
+<li><p>Remove any skills listed that are not class skills for the class. If the class has knowledge skills, copy the line for Knowledge for each individual skill and add the name (unless it has all, then merely add "(all)" to the name.</p></li>
+<li><p>Add the information about skill points to the approprite lines.</p></li>
+<li><p>If the class has a good base attack bonus, remove all instances of "<<!--  -->!--good" and  "good--<!--  -->>". Similarly, remove "<<!--  -->!--medium" and  "medium--<!--  -->>" if the class has a medium BAB, and so on.</p></li>
+<li><p>For saves, remove "<<!--  -->!--fb" and  "fb--<!--  -->>" if it has bad fort saves, "<<!--  -->!--fg" and  "fg--<!--  -->>" if it has good fort saves, and so on.</p></li>
+<li><p>Copy the special portion of the class table into the space in the "<<!--  -->td> <<!--  -->/td>" lines.</p></li>
+<li><p>If the class has spells per day, follow the following list: <ol>
+<li><p>If the class does not have 0-9 spell levels, remove the extra levels, as well as an equal number of "<<!--  -->td>&<!--  -->mdash;<<!--  -->/td>" lines for each level. If the class also has a spells known table, remove them from it as well.</p></li>
+<li><p>The first "<<!--  -->td>&<!--  -->mdash;<<!--  -->/td>" corresponds to level 0, the second level one, and so on.</p></li>
+<li><p>Replace the "&<!--  -->mdash;" in the "<<!--  -->td>&<!--  -->mdash;<<!--  -->/td>" with the appropriate value.</p></li>
+<li><p>Remove the comments from the spells known table if it has one, and put in the correct values.</p></li>
+</ol></p></li>
+<li><p>For the class feature description, copy all of them to the bottom, in the space in the "<<!--  -->p><<!--  -->b>Weapon and Armor Proficiency<<!--  -->/b>: <<!--  -->/p>" line.</p></li>
+<li><p>Put a "<<!--  -->/p><<!--  -->p>" at the start of the name for each class ability, and at the end of each paragraph.</p></li>
+<li><p>Wrap the names of the class abilities in <<!--  -->b> tags, so that "Energy Resistance (Ex):" becomes "<<!--  -->b>Energy Resistance (Ex)<<!--  -->/b>:".</p></li>
+</ol>
+
+</td>
+</tr>
+</table>
+</body>
+</html>

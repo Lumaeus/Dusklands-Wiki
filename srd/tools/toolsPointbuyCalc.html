@@ -1,0 +1,526 @@
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Point Buy Calculator with Ability Score Adjustment</title>
+<style type="text/css">
+
+h2 {
+   font-family: "Tahoma";
+   margin-bottom: 5px;
+}
+
+span.subhead {
+   font-size: small;
+   color: #808080;
+   margin-left: 10px;
+}
+
+div.total {
+   font-family: "Tahoma";
+   margin-left: 50px;
+   font-size: large;
+}
+
+span.total_points {
+   margin-left: 20px;
+}
+
+div.attr_sentence {
+   margin-top: 10px;
+   margin-left: 50px;
+}
+
+div.link_to {
+   margin-top: 10px;
+   margin-left: 50px;
+   font-family: "Tahoma";
+   font-size: large;
+}
+
+div.race {
+   margin-left: 50px;
+   margin-bottom: 10px;
+   font-family: "Tahoma";
+   font-size: large;
+}
+
+table {
+   margin-bottom: 20px;
+}
+
+th {
+   font-family: "Tahoma";
+   padding-left: 15px;
+}
+
+td {
+   padding-left: 15px;
+   border-bottom: thin solid #808080;
+}
+
+</style>
+</head>
+<body onLoad="initForm()">
+<div id="page">
+<div id="content" class="narrowcolumn">
+		<div class="post">
+			<h2>Point Buy Calculator for D&amp;D with Ability Score Modifiers</a></h2>
+        
+			<div class="entrytext">
+
+				<script type="text/javascript">
+   function initForm() {
+      document.getElementById("str").selectedIndex = 5;
+      document.getElementById("dex").selectedIndex = 5;
+      document.getElementById("con").selectedIndex = 5;
+      document.getElementById("iq").selectedIndex = 5;
+      document.getElementById("wis").selectedIndex = 5;
+      document.getElementById("cha").selectedIndex = 5;
+
+      document.getElementById("str_mod").value = 0;
+      document.getElementById("dex_mod").value = 0;
+      document.getElementById("con_mod").value = 0;
+      document.getElementById("iq_mod").value = 0;
+      document.getElementById("wis_mod").value = 0;
+      document.getElementById("cha_mod").value = 0;
+
+      document.getElementById("race").selectedIndex = 0;
+
+      addemup();
+   }
+  
+   function addemup() {
+      var str = parseInt(document.getElementById("str").value);
+      var dex = parseInt(document.getElementById("dex").value);
+      var con = parseInt(document.getElementById("con").value);
+      var iq = parseInt(document.getElementById("iq").value);
+      var wis = parseInt(document.getElementById("wis").value);
+      var cha = parseInt(document.getElementById("cha").value);
+
+      var str_index = document.getElementById("str").selectedIndex;
+      var dex_index = document.getElementById("dex").selectedIndex;
+      var con_index = document.getElementById("con").selectedIndex;
+      var iq_index = document.getElementById("iq").selectedIndex;
+      var wis_index = document.getElementById("wis").selectedIndex;
+      var cha_index = document.getElementById("cha").selectedIndex;
+      
+      var str_mod = parseInt(document.getElementById("str_mod").value);
+      var dex_mod = parseInt(document.getElementById("dex_mod").value);
+      var con_mod = parseInt(document.getElementById("con_mod").value);
+      var iq_mod = parseInt(document.getElementById("iq_mod").value);
+      var wis_mod = parseInt(document.getElementById("wis_mod").value);
+      var cha_mod = parseInt(document.getElementById("cha_mod").value);
+
+      var str_total = parseInt(document.getElementById("str").options[document.getElementById("str").selectedIndex].text) + parseInt(str_mod);
+      var dex_total = parseInt(document.getElementById("dex").options[document.getElementById("dex").selectedIndex].text) + parseInt(dex_mod);
+      var con_total = parseInt(document.getElementById("con").options[document.getElementById("con").selectedIndex].text) + parseInt(con_mod);
+      var iq_total = parseInt(document.getElementById("iq").options[document.getElementById("iq").selectedIndex].text) + parseInt(iq_mod);
+      var wis_total = parseInt(document.getElementById("wis").options[document.getElementById("wis").selectedIndex].text) + parseInt(wis_mod);
+      var cha_total = parseInt(document.getElementById("cha").options[document.getElementById("cha").selectedIndex].text) + parseInt(cha_mod);
+
+      document.getElementById("str_total").innerHTML = str_total;
+      document.getElementById("dex_total").innerHTML = dex_total;
+      document.getElementById("con_total").innerHTML = con_total;
+      document.getElementById("iq_total").innerHTML = iq_total;
+      document.getElementById("wis_total").innerHTML = wis_total;
+      document.getElementById("cha_total").innerHTML = cha_total;
+
+      var total = str + dex + con + iq + wis + cha;    
+      document.getElementById("total_points").innerHTML = total;
+
+      document.getElementById("attr_sentence").value = "STR: "+str_total+" DEX: "+dex_total+" CON: "+con_total+" INT: "+iq_total+" WIS: "+wis_total+" CHA: "+cha_total
+      var race = parseInt(document.getElementById("race").selectedIndex);
+
+      document.getElementById("link_to").href = "http://yellowrex.com/tools/pbcalc.php?str="+str_index+"&dex="+dex_index+"&con="+con_index+"&iq="+iq_index+"&wis="+wis_index+"&cha="+cha_index+"&str_mod="+str_mod+"&dex_mod="+dex_mod+"&con_mod="+con_mod+"&iq_mod="+iq_mod+"&wis_mod="+wis_mod+"&cha_mod="+cha_mod+"&race="+race;
+   }
+
+   function setRace(race) {
+      switch(race)
+      {
+         case "Human":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Dwarf":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 2;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = -2;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Elf":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 2;
+            document.getElementById("con_mod").value = -2;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Gnome":
+            document.getElementById("str_mod").value = -2;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = +2;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Half-Elf":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Half-Orc":
+            document.getElementById("str_mod").value = 2;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = -2;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = -2;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Halfling":
+            document.getElementById("str_mod").value = -2;
+            document.getElementById("dex_mod").value = 2;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Warforged":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 2;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = -2;
+            document.getElementById("cha_mod").value = -2;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Shifter":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 2;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = -2;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = -2;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Changeling":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Kalashtar":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Hobgoblin":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 2;
+            document.getElementById("con_mod").value = 2;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 1;
+            document.getElementById("dex_mod").disabled = 1;
+            document.getElementById("con_mod").disabled = 1;
+            document.getElementById("iq_mod").disabled = 1;
+            document.getElementById("wis_mod").disabled = 1;
+            document.getElementById("cha_mod").disabled = 1;
+            break;
+         case "Other":
+            document.getElementById("str_mod").value = 0;
+            document.getElementById("dex_mod").value = 0;
+            document.getElementById("con_mod").value = 0;
+            document.getElementById("iq_mod").value = 0;
+            document.getElementById("wis_mod").value = 0;
+            document.getElementById("cha_mod").value = 0;
+            document.getElementById("str_mod").disabled = 0;
+            document.getElementById("dex_mod").disabled = 0;
+            document.getElementById("con_mod").disabled = 0;
+            document.getElementById("iq_mod").disabled = 0;
+            document.getElementById("wis_mod").disabled = 0;
+            document.getElementById("cha_mod").disabled = 0;
+            break;
+      }
+
+      addemup();
+   }
+</script>
+<br />
+<div class="race">
+Race:
+   <select id="race" onChange="javascript: setRace(this.value);">
+      <option value="Human">Human</option>
+      <option value="Elf">Elf</option>
+      <option value="Half-Elf">Half-Elf</option>
+      <option value="Dwarf">Dwarf</option>
+      <option value="Halfling">Halfling</option>
+      <option value="Gnome">Gnome</option>
+      <option value="Half-Orc">Half-Orc</option>
+      <option value="Warforged">Warforged</option>
+      <option value="Shifter">Shifter</option>
+      <option value="Changeling">Changeling</option>
+      <option value="Kalashtar">Kalashtar</option>
+      <option value="Hobgoblin">Hobgoblin</option>
+      <option value="Other">Other</option>
+   </select>
+</div>
+<table id="pointbuy" cellpadding="2">
+  <tr>
+  <th>Ability</th>
+  <th>Purchased</th>
+  <th>Racial Mod</th>
+  <th>Actual</th>
+  </tr>
+  <tr>
+    <td>STR</td>
+    <td>
+      <select id="str" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+      </select>
+    </td>
+    <td><input type="text" size="3" id="str_mod" value="0" onChange="javascript: addemup();" disabled="1"/></td>
+    <td><span id="str_total">8</span></td>
+  </tr>
+  <tr>
+
+    <td>DEX</td>
+    <td>
+      <select id="dex" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+
+      </select>
+    </td>
+    <td><input type="text" size="3" id="dex_mod" value="0" onChange="javascript: addemup();" disabled="1" /></td>
+    <td><span id="dex_total">8</span></td>
+  </tr>
+  <tr>
+    <td>CON</td>
+    <td>
+      <select id="con" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+      </select>
+    </td>
+    <td><input type="text" size="3" id="con_mod" value="0" onChange="javascript: addemup();" disabled="1" /></td>
+    <td><span id="con_total">8</span></td>
+  </tr>
+  <tr>
+
+    <td>INT</td>
+    <td>
+      <select id="iq" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+
+      </select>
+    </td>
+    <td><input type="text" size="3" id="iq_mod" value="0" onChange="javascript: addemup();" disabled="1" /></td>
+    <td><span id="iq_total">8</span></td>
+  </tr>
+  <tr>
+    <td>WIS</td>
+    <td>
+      <select id="wis" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+      </select>
+    </td>
+    <td><input type="text" size="3" id="wis_mod" value="0" onChange="javascript: addemup();" disabled="1" /></td>
+    <td><span id="wis_total">8</span></td>
+  </tr>
+  <tr>
+
+    <td>CHA</td>
+    <td>
+      <select id="cha" onChange="javascript: addemup();">
+        <option value="-5">3</option>
+        <option value="-4">4</option>
+        <option value="-3">5</option>
+        <option value="-2">6</option>
+
+        <option value="-1">7</option>
+        <option value="0" selected>8</option>
+        <option value="1">9</option>
+        <option value="2">10</option>
+        <option value="3">11</option>
+        <option value="4">12</option>
+
+        <option value="5">13</option>
+        <option value="6">14</option>
+        <option value="8">15</option>
+        <option value="10">16</option>
+        <option value="13">17</option>
+        <option value="16">18</option>
+
+      </select>
+    </td>
+    <td><input type="text" size="3" id="cha_mod" value="0" onChange="javascript: addemup();" disabled="1" /></td>
+    <td><span id="cha_total">8</span></td>
+  </tr>
+  </table>
+  <div class="total">Total Points:  <span id="total_points" class="total_points">0</span></div>
+  <div class="attr_sentence"><input type="text" size="40" id="attr_sentence" onClick="javascript:this.select();" onBlur="javascript:addemup();" /></div>
+</div>
+</body>
+</html>

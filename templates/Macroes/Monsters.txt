@@ -1,0 +1,231 @@
+(Fine|Diminutive|Tiny|Small|Medium|Large|Huge|Gargantuan|Colossal) (Aberration|Animal|Construct|Deathless|Dragon|Elemental|Fey|Giant|Humanoid|Magical Beast|Monstrous Humanoid|Ooze|Outsider|Plant|Undead|Vermin)(.*)
+</p>\n<table style="width: 100%;" border="0" cellpadding="0" cellspacing="0">\n<tbody>\n<tr>\n<td>\n<h3><a id="" name=""></a></h3>\n</td>\n</tr>\n<tr>\n<td class="line"></td>\n</tr>\n</tbody>\n</table>\n<img class="wrap" src="../../../resource/images/BOOK/" />\n<span class="size-block"><b>$1 <a href="../../monsterTypes.html#$2"  style="color: black;">$2</a>$3</b>
+
+
+</a> *\((.*), (.*), (.*), (.*), (.*)\)
+</a> (<a href="../../monsterTypes.html#$1"  style="color: black;">$1</a>, <a href="../../monsterTypes.html#$2"  style="color: black;">$2</a>, <a href="../../monsterTypes.html#$3"  style="color: black;">$3</a>, <a href="../../monsterTypes.html#$4"  style="color: black;">$4</a>, <a href="../../monsterTypes.html#$5"  style="color: black;">$5</a>)
+
+
+</a> *\((.*), (.*), (.*), (.*)\)
+</a> (<a href="../../monsterTypes.html#$1"  style="color: black;">$1</a>, <a href="../../monsterTypes.html#$2"  style="color: black;">$2</a>, <a href="../../monsterTypes.html#$3"  style="color: black;">$3</a>, <a href="../../monsterTypes.html#$4"  style="color: black;">$4</a>)
+
+
+</a> *\((.*), (.*), (.*)\)
+</a> (<a href="../../monsterTypes.html#$1"  style="color: black;">$1</a>, <a href="../../monsterTypes.html#$2"  style="color: black;">$2</a>, <a href="../../monsterTypes.html#$3"  style="color: black;">$3</a>)
+
+
+</a> *\((.*), (.*)\)
+</a> (<a href="../../monsterTypes.html#$1"  style="color: black;">$1</a>, <a href="../../monsterTypes.html#$2"  style="color: black;">$2</a>)
+
+
+</a> *\(([:alpha:]+|Tanar'ri)\)
+</a> (<a href="../../monsterTypes.html#$1"  style="color: black;">$1</a>)
+
+
+^ *(Hit Dice|Initiative|Speed|Armor Class|Base Attack/Grapple|Attack|Full Attack|Space/Reach|Special Attacks|Special Qualities|Saves|Abilities|Skills|Feats|Environment|Organization|Challenge Rating|Treasure|Alignment|Advancement|Level Adjustment):
+</span><!--   -->\n<span class="stat-block"><b>$1</b>:
+
+
+<span class="stat-block"><b>(Hit Dice|Initiative|Speed|Armor Class|Base Attack/Grapple|Attacks?|Full Attack|Space/Reach|Special Attacks?|Special Qualities|Saves|Abilities|Skills|Feats|Organization|Challenge Rating|Treasure|Advancement|Level Adjustment)</b>: (A |An |As |Same|The|Increase|Natural|Convert|Change)
+</p><p><b>$1:</b> $2
+
+
+<span class="stat-block"><b>Level Adjustment</b>:.*
+&</span>\n<blockquote><p><i>
+
+
+^ *(Combat|Construction|Tactics)$
+</i></p></blockquote><p>\n</p><h6>&</h6>\n<p>
+
+
+^.*(SOCIETY|IN EBERRON|IN FAERÛN|AS CHARACTERS|CREATING AN? .*|TACTICS ROUND-BY-ROUND|TRAINING AN? .*|AS MOUNTS|ANIMAL COMPANIONS|SUMMONING .*|WITH CLASS LEVELS)$
+</p><h6>&</h6>\n<p>
+
+
+ *(.*\((Ex|Su|Sp)\):)
+</p><p><b>$1</b>
+
+
+^ *(Note|AC|Size and Type|Damage|Spell(-| )*like Abilit(y|ies)|Spellcasting|Psi-Like Abilities|Psionic Powers|Spells|.* Traits):
+</p><p><b>$1:</b>
+
+
+^ *—
+</p></li>\n<li><p>
+
+
+^ 
+</p><p>
+
+
+*************************
+With regular regex after long-form tidying:
+*************************
+
+
+(Appraise|Autohypnosis|Balance|Bluff|Climb|Concentration|Control Shape|Craft|Decipher Script|Diplomacy|Disable Device|Disguise|Escape Artist|Forgery|Gather Information|Handle Animal|Heal|Hide|Intimidate|Jump|Listen|Martial Lore|Move Silently|Open Lock|Perform|Profession|Psicraft|Ride|Search|Sense Motive|Sleight of Hand|Speak Language|Spellcraft|Spot|Survival|Swim|Truespeak|Tumble|Use Magic Device|Use Psionic Device|Use Rope) \+([:digit:]+)
+<a href="../../../skills/skillsAll.html#$1">$1</a> +$2
+
+
+Knowledge \((Arcana|Architecture and engineering|Dungeoneering|Geography|History|Local|Nature|Nobility and royalty|Psionics|Religion|The planes)\) \+([:digit:]+)
+<a href="../../../skills/skillsAll.html#knowledge">Knowledge ($1)</a> +$2
+
+
+#(Appraise|Autohypnosis|Balance|Bluff|Climb|Concentration|Control Shape|Craft|Decipher Script|Diplomacy|Disable Device|Disguise|Escape Artist|Forgery|Gather Information|Handle Animal|Heal|Hide|Intimidate|Jump|Listen|Martial Lore|Move Silently|Open Lock|Perform|Profession|Psicraft|Ride|Search|Sense Motive|Sleight of Hand|Speak Language|Spellcraft|Spot|Survival|Swim|Truespeak|Tumble|Use Magic Device|Use Psionic Device|Use Rope)">
+Make lowercase
+
+
+#Control Shape
+#control-shape
+
+
+#Decipher Script
+#decipher-script
+
+
+#Disable Device
+#disable-device
+
+
+#Escape Artist
+#escape-artist
+
+
+#Gather Information
+#gather-information
+
+
+#Handle Animal
+#handle-animal
+
+
+#Martial Lore
+#martial-lore
+
+
+#Move Silently
+#move-silently
+
+
+#Open Lock
+#open-lock
+
+
+#Sense Motive
+#sense-motive
+
+
+#Sleight of Hand
+#sleight-of-hand
+
+
+#Use Magic Device
+#use-magic-device
+
+
+#Use Psionic Device
+#use-psionic-device
+
+
+#Use Rope
+#use-rope
+
+
+(Strength|Constitution|Dexterity|Wisdom|Charisma|Intelligence) (Drain|Damage)
+$1 <a href="../../monsterTypes.html#ability-score-loss">$2</a>
+
+
+(Alternate form),
+<a href="../../monsterTypes.html#alternate-form">$1</a>,
+
+
+(blindsense) ([:digit:])
+<a href="../../monsterTypes.html#blindsense">$1</a> $2
+
+
+(blindsight) ([:digit:])
+<a href="../../monsterTypes.html#blindsight">$1</a> $2
+
+
+(Breath weapon),
+<a href="../../monsterTypes.html#breath-weapon">$1</a>,
+
+
+(Change shape),
+<a href="../../monsterTypes.html#change-shape">$1</a>,
+
+
+(constrict) ([:digit:])
+<a href="../../monsterTypes.html#constrict">$1</a> $2
+
+
+(Damage Reduction) ([:digit:])
+<a href="../../monsterTypes.html#DR">$1</a> $2
+
+
+(energy drain),
+<a href="../../monsterTypes.html#energy-drain">$1</a>,
+
+
+(fast healing) ([:digit:])
+<a href="../../monsterTypes.html#fast-healing">$1</a> $2
+
+
+((death|petrifying) gaze)
+<a href="../../monsterTypes.html#gaze">$1</a>
+
+
+(improved grab),
+<a href="../../monsterTypes.html#improved-grab">$1</a>,
+
+
+(low-light vison),
+<a href="../../monsterTypes.html#low-light-vision">$1</a>,
+
+
+(paralysis),
+<a href="../../monsterTypes.html#paralysis">$1</a>,
+
+
+(poison),
+<a href="../../monsterTypes.html#poison">$1</a>,
+
+
+(rake) ([:digit:])
+<a href="../../monsterTypes.html#rake">$1</a> $2
+
+
+(regeneration) ([:digit:])
+<a href="../../monsterTypes.html#regeneration">$1</a> $2
+
+
+(resistance to (fire|cold|acid|force|electricity)) ([:digit:])
+<a href="../../monsterTypes.html#resistance-to-energy">$1</a> $3
+
+
+(spell resistance) ([:digit:])
+<a href="../../monsterTypes.html#SR">$1</a> $2
+
+
+(swallow whole),
+<a href="../../monsterTypes.html#swallow-whole">$1</a>,
+
+
+(trample) ([:digit:])
+<a href="../../monsterTypes.html#trample">$1</a> $2
+
+
+(tremorsense) ([:digit:])
+<a href="../../monsterTypes.html#tremorsense">$1</a> $2
+
+
+([:digit:]) (turn resistance)
+$1 <a href="../../monsterTypes.html#turn-resistance">$2</a>
+
+
+(turn resistance) \+([:digit:])
+<a href="../../monsterTypes.html#turn-resistance">$1</a> +$2
+
+
+(vulnerability to (fire|cold|acid|force|electricity))
+<a href="../../monsterTypes.html#vulnerability-to-energy">$1</a>

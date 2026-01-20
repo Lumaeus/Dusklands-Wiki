@@ -1,0 +1,15 @@
+Complete Adventurer spells restored. 
+
+"Monster" page restored. 
+
+Discord Link fixed.
+
+Added animal trick rules to character creation.
+
+Fixed some text referring to the mythical "human" race.
+
+Kobold small size text made clear on weapons.
+
+Typos.
+
+Little expansion icon by Monster folder added (making this officially better than the original SRD).

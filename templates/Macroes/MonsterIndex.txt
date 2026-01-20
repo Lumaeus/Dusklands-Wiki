@@ -1,0 +1,57 @@
+<h3?6?><a id="(.*)" name=".*"></a>(.*)</h3?6?>
+\n<tr><td><a href="../monsters/monsters/BOOK/.html#$1">$1</a></td>
+
+<span class="size-block"><b>(.*)<a href="../../monsterTypes.html#.*" style="color: black;">(.*)</a> *(\(.*\))*</b></span>
+<td>$1</td>\n<td>$2</td>\n<td>$3</td>
+
+<span class="stat-block"><b>Environment</b>:(.*)</span> <!--   -->
+<td>$1</td>MARKER
+
+<span class="stat-block"><b>Challenge Rating</b>:(.*)</span> <!--   -->
+<td>$1</td>
+
+<span class="stat-block"><b>Level Adjustment</b>:(.*)</span>
+<td>$1</td>\n<td>SOURCE</td></tr>\n
+
+<span class="stat-block"><b>.*<!--   -->
+
+
+<img class="wrap" src="../../../resource/images/.*" />
+
+
+<p>.*</p>
+
+
+<h6>.*</h6>
+
+
+<li>.*</li>
+
+
+^</?(blockquote|table style="width: 100%;" border="0" cellpadding="0" cellspacing="0"|tbody|td|tr|td class="line"></td|table|li|ul)>$
+
+
+<!--   -->
+
+
+^$
+
+
+(\(|\))
+
+
+</a>, <a href="../../monsterTypes.html#([:alpha:]|%|[:digit:])+" style="color: black;">
+, 
+
+</a></td>( <!--   -->)*
+</td>
+
+<td> *<a href="../../monsterTypes.html#([:alpha:]|%|[:digit:])+" style="color: black;">
+<td>
+
+<tr>
+\n\n\n&\n
+
+
+</tr>
+\n&\n\n\n

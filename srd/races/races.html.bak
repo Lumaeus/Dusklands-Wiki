@@ -1,0 +1,1186 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/html; charset=us-ascii" http-equiv="content-type" />
+<link rel="shortcut icon" href="../resource/images/resource/favicon.ico" />
+<title>SRD - PC Races</title>
+<link rel="stylesheet" type="text/css" href="../resource/style.css" />
+</head>
+<body>
+<table>
+<tr>
+<td>
+<h2><a id="races" name="races"></a>Races</h2>
+
+<p>The elven woods are home to the elves and their allies.
+Not many dwarves or half-orcs live there. In turn, elves, halflings, and lizardfolk are hard to find in
+underground dwarven cities. In the big cities, however, the promise of power and
+profit brings together people of all the common races: drow, dwarves, elves, gnomes, goblins, halflings, kobolds, 
+lizardfolk, and orcs.</p>
+
+<h3>CHOOSING A RACE</h3>
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<p class="initial">After you roll your ability scores and before you write them on your
+character sheet, choose your character's race. At the same time, you
+should choose a class, since race affects how well a character can do
+in each class. Once you know your character's race and class, assign
+your ability score rolls to particular abilities, and continue detailing your character.</p>
+<p>You can play a character of any race and class combination, but
+certain races do better pursuing certain careers. Halflings, for
+example, can be fighters, but their small size and special features
+often make them better as rogues.</p>
+<p>Your character's race gives you plenty of cues as to what sort of
+person he or she is, how he or she feels about characters of other
+races, and what his or her motivations might be. Remember, however,
+that these descriptions apply only to the majority of each race's
+members. In each race, some individuals diverge from the norm,
+and your character could be one of these. Don't let a description of a
+race keep you from detailing your character as you like.</p>
+
+
+<h3>RACIAL CHARACTERISTICS</h3>
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+
+
+<p class="initial">Your character's race determines some of his or her qualities.</p>
+
+<h5><a id="race-and-languages" name="race-and-languages"></a>RACE AND LANGUAGES</h5>
+<p class="initial">In a big city, visitors can hear all manner of languages being spoken.
+Dwarves haggle over gems in Dwarven, elf sages engage in learned
+debates in Elven, and preachers call out prayers in Celestial. The
+language heard most, however, is Common, a tongue shared by all
+who take part in the culture at large. With all these languages in use,
+it is easy for people to learn other languages, and adventurers often
+speak several tongues.</p>
+<p>All characters know how to speak Common. Each race also speaks a racial language, as
+appropriate. A character who has an Intelligence bonus at 1st level speaks other
+languages as well, one extra language per point of Intelligence
+bonus as a starting character.</p>
+<p><a id="class-related-languages" name="class-related-languages"></a>
+
+<h5><a id="small-characters" name="small-characters"></a>SMALL CHARACTERS</h5>
+<p class="initial">A Small character gets a +1 size bonus to Armor Class, a +1 size bonus
+on attack rolls, and a +4 size bonus on <a href="../skills/skillsAll.html#stealth"
+style="color: rgb(87, 158, 182);">Stealth</a> checks. The bonus on
+attacks results from the fact that it's really relative size that matters in
+determining attack chances. It's no harder for a halfling to hit another
+halfling than it is for a dwarf to hit another dwarf, because the
+attacking halfling's bonus on attack rolls counteracts the defending
+halfling's bonus to Armor Class. Likewise, a halfling has an easy time
+hitting a dwarf, just as a dwarf has an easy time hitting an ogre, and
+an ogre has an easy time hitting a giant.</p>
+<p>A Small character's carrying capacity is three-quarters of that of a Medium character.</p>
+<p>A Small character generally moves about two-thirds as fast as a Medium character.</p>
+<p>A Small character must use smaller weapons than a Medium character.</p>
+
+
+<h3>RACES</h3>
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+
+<ul>
+<li><a href="#drow-elf">Drow</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#dwarves">Dwarves</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#elves">Elves</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#gnomes">Gnomes</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#goblins">Goblins</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+
+<ul>
+<li><a href="#halflings">Halflings</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#kobolds">Kobolds</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#lizardfolk">Lizardfolk</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+
+<ul>
+<li><a href="#orcs">Orcs</a></li>
+<ul>
+</ul>
+</ul>
+<br />
+<h3><a id="drow" name="drow"></a>DROW</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/drow.jpg" class="drow"  />
+<p class="initial">Native to the impossible depths of the Underdark, the drow are the only truly subterranean race in the Empire. While gnomes have their 
+warrens and dwarves their mountain strongholds, both of these other races have always depended upon the surface for some of their basic needs. The drow are 
+born to the darkness, and it is the uncommon drow who chooses to live a life under the harsh gaze of the sun.</p>
+<p><b>Personality</b>: Drow are a historically reserved species, foreign to laughter and sobbing and slow to speech. While this behavior can seem 
+standoffish or taciturn to other races, this habit is natural to creatures living in echoing and dangerous caves. Those familiar with the drow can see that 
+they are no less emotional nor less communicative than surface dwellers; they merely express themselves through a complex series of expressions and gestures
+alien to the world above.</p>
+<p><b>Physical Description</b>:
+Drow approach five feet in height, with the rare few surpassing it. The race is not sexually differentiated in height nor weight, but they do express 
+a variation in the slope of their pointy ears and the width of their foreheads. Drow tend to have as much difficulty determining the sex of surface 
+races as those races have determining that of the drow. Drow have dark skin, often described as black, but in reality anywhere from deep navy to an almost 
+impossibly dark green. These colors tend to become slightly more apparent in those drow who spend time regularly in the light. Their hair is a 
+translucent white, which layers into opacity. Neither sex grows facial hair, though false beards and moustaches are occasionally seen as fashionable for 
+both sexes. Traditional drow clothing is ingeniously layered and of luxurious texture; however, these garments are often garish or clashing, as without 
+light, color has never factored into drow reasoning. Drow live extremely long lives, and some claim to have surpassed a millennium in age.</p>
+<p><b>Relations</b>: Because of both their cultural differences and their relatively recent involvement in surface affairs (the Empire having only in the 
+reign of Empress Jehanna the Blessed properly annexed the Underdark), drow are often seen as aloof and mysterious by the other races. Despite their extreme 
+lifespan differences, drow often forge strong bonds with kobolds and goblins. The former have similar complaints about the sun and the latter are easy to 
+read simply because their internal and external lives are almost the same.</p>
+<p><b>Drow Lands</b>: The Underdark has long served as the home of the drow, and tribal communities dot the endless caves and corridors. While part of the 
+Empire, the Underdark sees relatively few visitors, as it wasn't until the past few centuries that anyone attempted to build a large permanent settlement. The drow of the Underdark survive mostly on hunted and fished food, with a surprisingly wide array of fungal supplements.</p>
+<p><b>Religion</b>: While the Five Gods are venerated in the Underdark as universally as the surface, the drow offer further worship to their creator 
+goddess, Lolth. Tribal chiefs are often priestesses and priests of this spider goddess, serving to weave the web of community and of the past, bearing 
+the memories of their people in elaborate stories.</p>
+<p><b>Language</b>: Drow do not have a spoken language of their own, relying instead on a complex system of gestures (both one-handed and full-body) known 
+as Drow Sign. When drow do speak, whether to utter the verbal components of a spell or to communicate with the surface races, their voices are famously soft 
+and their elocution distinctly careful.</p>
+<p><b>Names</b>: Drow name their children according to the motions most common to the infant in its first dozen years. These sign-names, however, prove 
+difficult for outsiders, and drow who venture to the surface often choose a second name to facilitate communication. These chosen names are sometimes those 
+typical of the other races and sometimes simply words in the Common language whose sound or meaning is pleasing (or amusing) to the drow in question.</p>
+<h5>DROW RACIAL TRAITS</h5>
+<ul>
+<li>
+<p>Medium: As Medium creatures, drow have no special bonuses or penalties due to their size.</p>
+</li>
+<li>
+<p>Drow base land speed is 30 feet.</p>
+</li>
+<li>
+<p>Ancestral Memories: the long-lived drow have a rich storytelling tradition, and this means that even as foreigners to the world above, they can recall 
+forgotten lore. A drow receives +2 to all Knowledge (history) checks, as well as any check to recall legends or stories of long ago.</p>
+</li>
+<li>
+<p>Troglobite Metabolism: in order to survive in the harsh and sparse Underdark, drow have evolved to more efficiently extract energy from food. Drow only 
+need to consume as much as Small creatures (half that of Medium creatures), despite their size.</p>
+<li>
+<p>+2 racial bonus on Perception and Bluff checks. To a drow's eyes, everything on the surface is cast in violent detail, and they see things the surface 
+races take for granted. In addition, their unusual relationship to speech means they are harder to catch in a lie, since they already sound strange.</p>
+</li>
+<li>
+<p>Darkvision out to 120 feet. Darkvision is black and white only, but it is otherwise like normal sight, and drow can function just fine with no light at all. </p>
+</li>
+<li>
+<p>Spell-Like Abilities: Drow can use the following spell-like abilities once per day:  <a style="color: rgb(87, 158, 182);" href="../magic/spells/spells/spellsAllCore.html#darkness">darkness</a>, 
+<a style="color: rgb(87, 158, 182);" href="../magic/spells/spells/spellsAllCore.html#faerie-fire">faerie fire</a>, and <a style="color: rgb(87, 158, 182);" href=
+"../magic/spells/spells/spellsAllCore.html#ghost-sound">ghost sound</a>. Caster level equals the drow's class levels.</p>
+</li>
+<li>
+<p>Light Blindness: Abrupt exposure to bright light (such as sunlight or a daylight spell) <a style="color: rgb(87, 158, 182);" href=
+"../basic/abilitiesAndConditions.html#blinded">blinds</a> drow for 1 round.</p>
+</li>
+<li>
+<p>Automatic Languages: Common, Drow Sign. </p>
+</li>
+</ul>
+
+<h3><a id="dwarves" name="dwarves"></a>DWARVES</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/dwarf.jpg" class="dwarf" />
+<p class="initial">Dwarves are known for their skill in warfare, their ability to withstand
+physical and magical punishment, their knowledge of the
+earth's secrets, their hard work, and their capacity for drinking ale.
+Their gargantuan strongholds, carved out from the insides of mountains,
+are renowned for the marvelous treasures that they produce as
+gifts or for trade.</p>
+<p><b>Personality</b>: Dwarves are slow to laugh or jest
+and suspicious of strangers, but they are
+generous to those few who earn
+their trust. Dwarves value gold,
+gems, jewelry, and art objects
+made with these precious
+materials, and they have
+been known to succumb
+to greed. They fight
+neither recklessly nor
+timidly, but with a careful
+courage and tenacity.
+Their sense of justice is
+strong, but at its worst it can
+turn into a thirst for vengeance.
+Among gnomes, who
+get along famously with
+dwarves, a mild oath is "If I'm
+lying, may I cross a dwarf."</p>
+<p><b>Physical Description</b>:
+Dwarves stand only 4 to 4-1/2
+feet tall, but they are so broad
+and compact that they are, on
+average, often heavier than elves.
+Dwarf men are
+slightly taller and noticeably
+heavier than dwarf women.
+Dwarves' skin ranges from 
+deep tan to rich brown,
+and their eyes are dark.
+Their hair is usually black,
+gray, or brown, and worn
+long. Dwarf men value
+their beards highly and
+groom them very
+carefully. Dwarven women 
+vary from culture to culture 
+how they treat their facial hair
+some holding that a well maintained
+beard is a woman's honor and some
+preferring to imitate other races
+and shave their face bare. 
+Dwarves favor
+simple styles for their
+hair, beards, and clothes.
+Dwarves are considered adults at about age 40, and they can live to
+be more than 400 years old.</p>
+<p><b>Relations</b>: Dwarves get along fine with gnomes, but often 
+find themselves at odds with kobolds, whom they see as wasting 
+the caverns in which they live by not building vast cities or mines.
+Dwarves say, "The difference
+between an acquaintance and a friend is about a hundred years."
+Races with shorter life spans, have a hard time forging truly
+strong bonds with dwarves. The best dwarf friendships with these
+short-lived races is when the dwarf liked their parents and
+grandparents. Dwarves often fail to appreciate elves' subtlety and art,
+regarding elves as unpredictable, fickle, and flighty. Still, elves and
+dwarves have, through the ages, formed some famous partnerships, both
+professional and romantic, which endured for centuries. 
+Dwarves hold orcs in esteem, as arming and armoring such an immense
+race is a challenge worth pursuing.</p>
+<p><b>Dwarven Lands</b>: Dwarven strongholds usually lie deep beneath
+the stony faces of mountains, where the dwarves mine gems and
+precious metals and forge items of wonder. Members of other races
+are warmly regarded in these places, and only the holy sanctuaries
+and sacred resting ground are off-limits to them. Whatever wealth the
+dwarves can't find in their mountains, they gain through trade.
+Dwarves dislike water travel, so enterprising lizardfolk frequently
+handle trade in dwarven goods when travel is along a water route.
+Dwarves elsewhere in the empire are typically soldiers, weaponsmiths,
+armorsmiths, jewelers, and artisans. Dwarf bodyguards are
+renowned for their courage and loyalty, and they are well rewarded
+for their virtues.</p>
+<p><b>Religion</b>: While there are no defenders of the 
+Five Gods more stalwart than the dwarves, the creator deity
+of the dwarves is Moradin, the
+Soul Forger. He is the model for the dwarves, and he
+expects his people to work for the betterment of the
+dwarf race.</p>
+<p><b>Language</b>: Dwarves speak Dwarven, which has its
+own runic script. Dwarven literature is marked by
+a frequently fantastical epic form. 
+The Dwarven alphabet is also
+used (with minor variations) for the Gnome, Giant,
+Goblin, Orc, and Terran languages. The Dwarven language
+is consonant-heavy and regarded as extremely precise, 
+though in practice that precision is more an artifact
+of dwarven culture.</p>
+<p><b>Names</b>: A dwarf's name is granted to him by his clan
+elder, in accordance with tradition. Every proper dwarven
+name has been used and reused down through the generations.
+A dwarf's name is not his own. It belongs to his clan.
+If he misuses it or brings shame to it, his clan will strip him
+of it. A dwarf stripped of his name is forbidden by dwarven
+law to use any dwarven name in its place.</p>
+<p><i>Male Names</i>: Barendd, Brottor, Eberk, Einkil, Oskar,
+Rurik, Taklinn, Torderk, Traubon, Ulfgar, Veit.</p>
+<p><i>Female Names</i>: Artin, Audhild, Dagnal, Diesa,
+Gunnloda, Hlin, Ilde, Liftrasa, Sannl, Torgga.</p>
+<p><i>Clan Names</i>: Balderk,
+Dankil, Gorunn, Holderhek,
+Loderr, Lutgehr, Rumnaheim,
+Strakeln, Torunn, Ungart.</p>
+
+
+<h5>DWARF RACIAL TRAITS</h5>
+<ul>
+<li>
+<p class="initial">Medium: As Medium creatures, dwarves have no special bonuses or penalties due to their size.</p>
+</li>
+<li>
+<p>Dwarf base land speed is 20 feet. However, dwarves can move at this speed even when wearing medium or heavy armor or when carrying a medium or
+heavy load (unlike other creatures, whose speed is reduced in such situations).</p>
+</li>
+<li><a id="dwarf-darkvision" name="dwarf-darkvision"></a>
+<p>Darkvision: Dwarves can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and dwarves can
+function just fine with no light at all.</p>
+</li>
+<li><a id="dwarf-stonecunning" name="dwarf-stonecunning"></a>
+<p>Stonecunning: This ability grants a dwarf a +2 racial bonus on <a href="../skills/skillsAll.html#search" style="color: rgb(87, 158, 182);">Search</a> checks
+to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces,
+shaky stone ceilings, and the like. Something that isn't stone but that is disguised as stone also counts as unusual stonework. A dwarf who
+merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a dwarf can use the Search skill to
+find stonework traps as a rogue can. A dwarf can also intuit depth, sensing his approximate depth underground as naturally as an orc can sense which
+way is up. Dwarves have a sixth sense
+about stonework, an innate ability that they get plenty of
+opportunity to practice and hone in their underground homes.</p>
+</li>
+<li><a id="dwarf-weapon-familiarity" name="dwarf-weapon-familiarity"></a>
+<p>Weapon Familiarity: Dwarves may treat dwarven waraxes and dwarven urgroshes as martial weapons, rather than exotic weapons.</p>
+</li>
+<li><a id="stability" name="stability"></a>
+<p>Stability: A dwarf gains a +4 bonus on ability checks made to resist being <a href="../basic/specialAttacks.html#bull-rush" style=
+"color: rgb(87, 158, 182);">bull rushed</a> or <a href="../basic/specialAttacks.html#tripped" style="color: rgb(87, 158, 182);">tripped</a> when standing on
+the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).</p>
+</li>
+<li>
+<p>+2 racial bonus on saving throws against poison: Dwarves are
+hardy and resistant to toxins.</p>
+</li>
+<li>
+<p>+2 racial bonus on saving throws against spells and spell-like effects: Dwarves have an innate resistance to magic spells.</p>
+</li>
+<li>
+<p>+1 racial bonus on attack rolls against two types of creatures 
+from the Favored Enemies subtable under the Ranger class:
+Dwarves are trained in the special combat techniques that allow
+them to fight their common enemies more effectively.</p>
+</li>
+<li>
+<p>+4 dodge bonus to Armor Class against monsters of the giant type (such as ogres, trolls, and hill giants): This bonus represents
+special training that dwarves undergo, during which they learn
+tricks that previous generations developed in their battles with
+giants. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as
+when it's caught <a href="../basic/abilitiesAndConditions.html#flat-footed" style="color: rgb(87, 158, 182);">flat-footed</a>, it loses its dodge bonus,
+too.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#appraise" style="color: rgb(87, 158, 182);">Appraise</a> checks that are related to stone or metal
+items: Dwarves are familiar with valuable items of all kinds,
+especially those made of stone or metal.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#craft" style="color: rgb(87, 158, 182);">Craft</a> checks that are related to stone or
+metal: Dwarves are especially capable with stonework and metalwork.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Dwarven. </p>
+</li>
+</ul>
+
+<h3><a id="elves" name="elves"></a>ELVES</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/elf.jpg" class="elf" />
+<p class="initial">Elves are seen in every city in the Empire, 
+always welcome yet never at
+home there. They are well known for their poetry, dance, song, lore,
+and magical arts. Elves favor things of natural and simple beauty.
+When danger threatens their woodland homes, however, elves
+reveal a more martial side, demonstrating skill with sword, bow, and
+battle strategy.</p>
+<p><b>Personality</b>: Elves are more often amused than excited, and more
+likely to be curious than greedy. With such a long life span, they
+tend to keep a broad perspective on events, remaining aloof and
+unfazed by petty happenstance. When pursuing a goal, however,
+whether an adventurous mission or learning a new skill or art, they
+can be focused and relentless. They are slow to make friends and
+enemies, and even slower to forget them. They reply to petty insults
+with disdain and to serious insults with vengeance.</p>
+<p><b>Physical Description</b>: Elves are short and slim, standing about
+4-1/2 to 5-1/2 feet tall and typically weighing 95 to 135 pounds, with
+elf men the same height as and only marginally heavier than elf
+women. They are graceful but frail. They tend to be pale-skinned
+and dark-haired, with deep green eyes. They prefer simple, comfortable clothes, especially in pastel
+blues and greens, and they enjoy simple yet elegant jewelry. Elves
+possess unearthly grace and fine features. An elf
+reaches adulthood at about 110 years of age and can live to be more
+than 700 years old.</p>
+<p>Elves do not sleep, as members of the other common races do.
+Instead, an elf meditates in a deep trance for 4 hours a day. An elf
+resting in this fashion gains the same benefit that other races do
+from 8 hours of sleep. While meditating, an elf dreams, though
+these dreams are actually mental exercises that have become
+reflexive through years of practice. The Common word for an elf's
+meditation is "trance," as in "four hours of trance."</p>
+<p><b>Relations</b>: Elves consider orcs rather unrefined, halflings a
+bit staid, gnomes somewhat trivial, and dwarves not at all fun. They
+look on short-lived kobolds and goblins with some degree of pity. 
+While haughty, elves are not particular
+the way halflings and dwarves can be, and they are generally
+pleasant and gracious even to those who fall short of elven standards
+(a category that encompasses just about everybody who's not an elf).</p>
+<p><b>Elven Lands</b>: Most elves live in woodland clans numbering less
+than two hundred souls. Their well-hidden villages blend into the
+trees, doing little harm to the forest. They hunt game, gather food,
+and grow vegetables, and their skill and magic allowing them to
+support themselves amply without the need for clearing and
+plowing land. Outside of those who have chosen to live in more 
+metropolitan areas in the Empire, elves' contact with outsiders 
+is usually limited, though
+some few elves make a good living trading finely worked elven
+clothes and crafts for the metals that elves have no interest in
+mining.
+Elves encountered outside of elven lands are commonly wandering
+minstrels, favored artists, or sages. Ecclesiasts compete for the
+services of elf instructors, who teach swordplay to their children.</p>
+<p><b>Religion</b>: Ancient partisans of the Five Gods, the elves also
+offer worship to their creator deity, Corellon Larethian, the
+Protector and Preserver of life. Elven myth holds that it was from his
+blood, shed in the first war, that the
+elves first arose. Corellon is a patron of magical study, arts, dance,
+and poetry, as well as a powerful warrior god.</p>
+<p><b>Language</b>: Elves speak a fluid language of subtle intonations and
+intricate grammar. While Elven literature is rich and varied, it is the
+language's songs and poems that are most famous. Many bards learn
+Elven so they can add Elven ballads to their repertoires. Others
+simply memorize Elven songs by sound. The Elven script, as flowing
+as the spoken word, also serves as the script for Sylvan, the language
+of dryads and pixies, and for Aquan, the language of water-based
+creatures.</p>
+<p><b>Names</b>: When an elf declares herself an adult, usually some time
+after her hundredth birthday, she also selects a name. Those who
+knew her as a youngster may or may not continue to call her by her
+"child name," and she may or may not care. An elf's adult name is a
+unique creation, though it may reflect the names of those she
+admires or the names of others in her family. In addition, she bears
+her family name. Family names are combinations of regular Elven
+words; and some elves traveling among other races translate their
+names into Common while others use the Elven version.</p>
+<p><i>Male Names</i>: Aramil, Aust, Enialis, Heian, Himo, Ivellios, Laucian,
+Quarion, Soverliss, Thamior, Tharivol.</p>
+<p><i>Female Names</i>: Anastrianna, Antinua, Drusilia, Felosial, Ielenia,
+Lia, Mialee, Qillathe, Silaqui, Vadania, Valanthe, Xanaphia.</p>
+<p><i>Family Names (Common Translations)</i>: Amastacia
+(Starflower), Amakiir (Gemflower), Galanodel (Moonwhisper),
+Holimion (Diamonddew), Liadon (Silverfrond), Meliamne (Oakenheel),
+Nailo (Nightbreeze), Siannodel (Moonbrook), Ilphukiir
+(Gemblossom), Xiloscient (Goldpetal).</p>
+
+
+<h5>ELF RACIAL TRAITS</h5>
+
+<ul>
+<li>
+<p>Medium: As Medium creatures, elves have no special bonuses or penalties due to their size.</p>
+</li>
+<li>
+<p>Elf base land speed is 30 feet.</p>
+</li>
+<li>
+<p>Immunity to magic sleep effects, and a +2 racial saving throw bonus against enchantment spells or effects.</p>
+</li>
+<li><a id="elf-low-light-vision" name="elf-low-light-vision"></a>
+<p>Low-Light Vision: An elf can see twice as far as other races in starlight, moonlight, torchlight, and similar conditions of poor illumination. She
+retains the ability to distinguish color and detail under these conditions.</p>
+</li>
+<li>
+<p>Weapon Proficiency: Elves receive the Martial Weapon Proficiency feats for the longsword, rapier, longbow (including composite longbow), and
+shortbow (including composite shortbow) as bonus feats. Elves esteem the arts of swordplay and
+archery, so all elves are familiar with these weapons.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#perception" style="color: rgb(87, 158, 182);">Perception</a> and <a href="../skills/skillsAll.html#search" style=
+"color: rgb(87, 158, 182);">Search</a> checks. An elf who merely passes
+within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it.
+An elf's senses are so keen that she practically has a
+sixth sense about hidden portals.</p>
+</li>
+<li>
+<p>+1 racial bonus on attack rolls made with a longbow (including composite longbow) or 
+shortbow (including a composite shortbow). Elven eyesight and patience allow elves to be 
+uniquely gifted with such weaponry.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Elven. </p>
+</li>
+</ul>
+
+<h3><a id="gnomes" name="gnomes"></a>GNOMES</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/gnome.jpg" class="gnome" />
+<p class="initial">Gnomes are welcome everywhere as technicians, alchemists, and
+inventors. Despite the demand for their skills, most gnomes prefer
+to remain among their own kind, living in comfortable burrows
+beneath rolling, wooded hills where animals abound.</p>
+<p><b>Personality</b>: Gnomes adore animals, beautiful gems, and jokes of
+all kinds. Members of this race have a great sense of humor, and
+while they love puns, jokes, and games, they relish tricks - the more
+intricate the better. They apply the same dedication to more
+practical arts, such as engineering, as they do to their pranks.
+Gnomes are inquisitive. They love to find things out by personal
+experience. At times they're even reckless. Their curiosity makes
+them skilled engineers, since they are always trying new ways to
+build things. Sometimes a gnome pulls a prank just to see how the
+people involved will react.</p>
+<p><b>Physical Description</b>: Gnomes stand about 3 to 3-1/2 feet tall
+and weigh 40 to 45 pounds. Their skin ranges from dark tan to
+woody brown, their hair is fair to brown, and their eyes can be any shade. 
+Gnome males prefer short, carefully trimmed beards. Gnomes
+generally wear leather or earth tones, and they decorate their clothes
+with intricate stitching or fine jewelry. Gnomes reach adulthood at
+about age 40, and they live about 350 years, though some can live
+almost 500 years.</p>
+<p><b>Relations</b>: Gnomes get along well with dwarves, who share their
+love of precious objects, their curiosity about mechanical devices,
+but poorly with goblins, whom they find to be erratic. They enjoy the company of
+halflings, especially those who are easygoing enough to put up with
+pranks and jests. Most gnomes are a little suspicious of the taller
+races - drow, elves, lizardfolk, and orcs - but they are rarely
+hostile or malicious.</p>
+<p><b>Gnome Lands</b>: Gnomes make their homes in hilly, wooded
+lands. They live underground but get more fresh air than dwarves
+do, enjoying the natural, living world on the surface whenever they
+can. Their homes are well hidden, by both clever construction and
+illusions. Those who come to visit and are welcome are ushered into
+the bright, warm burrows. Those who are not welcome never find
+the burrows in the first place.
+Gnomes who settle in cities are commonly gemcutters,
+mechanics, sages, or tutors. Some wealthy families retain gnome
+tutors.</p>
+<p><b>Religion</b>: Gnomes rejoice in the grace of the Five Gods as 
+much as the other races, but they swear additional fealty to 
+Garl Glittergold, the Watchful
+Protector. His clerics teach that gnomes are to cherish and support
+their communities. Pranks are seen as ways to lighten spirits and to
+keep gnomes humble, not as ways for pranksters to triumph over
+those they trick.</p>
+<p><b>Language</b>: The Gnome language, which uses the Dwarven script,
+is renowned for its technical treatises and its catalogs of knowledge
+about the natural world. Many herbalists, naturalists, and
+engineers commonly learn Gnome in order to read the best books
+on their topics of study.</p>
+<p><b>Names</b>: Gnomes love names, and most have half a dozen or so. As
+a gnome grows up, his mother gives him a name, his father gives
+him a name, his clan elder gives him a name, his aunts and uncles
+give him names, and he gains nicknames from just about anyone.
+Gnome names are typically variants on the names of ancestors or
+distant relatives, though some are purely new inventions. When
+dealing with outsiders who are rather "stuffy" about
+names, a gnome learns to act as if he has no more than three names:
+a personal name, a clan name, and a nickname. When deciding
+which of his several names to use among them, a gnome
+generally chooses the one that's the most fun to say. Gnome clan
+names are combinations of common Gnome words, and gnomes
+almost always translate them into Common when in foreign lands
+(or into Elven when in elven lands, and so on).</p>
+<p><i>Male Names</i>: Boddynock, Dimble, Fonkin, Gimble, Glim, Gerbo,
+Jebeddo, Namfoodle, Roondar, Seebo, Zook.</p>
+<p><i>Female Names</i>: Bimpnottin, Caramip, Duvamil, Ellywick,
+Ellyjobell, Loopmottin, Mardnab, Roywyn, Shamil, Waywocket.</p>
+<p><i>Clan Names</i>: Beren, Daergel, Folkor, Garrick, Nackle, Murnig,
+Ningel, Raulnor, Scheppen, Turen.</p>
+<p><i>Nicknames</i>: Aleslosh, Ashhearth, Badger, Cloak, Doublelock,
+Filchbatter, Fnipper, Oneshoe, Sparklegem, Stumbleduck.</p>
+
+<h5>GNOME RACIAL TRAITS</h5>
+
+<ul>
+<li>
+<p>Small: As a Small creature, a gnome gains a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on <a href=
+"../skills/skillsAll.html#stealth" style="color: rgb(87, 158, 182);">Stealth</a> checks, but he uses smaller weapons than medium races use, and his lifting and carrying
+limits are three-quarters of those of a Medium character.</p>
+</li>
+<li>
+<p>Gnome base land speed is 20 feet.</p>
+</li>
+<li><a id="gnome-low-light-vision" name="gnome-low-light-vision"></a>
+<p>Low-Light Vision: A gnome can see twice as far as other races in starlight, moonlight, torchlight, and similar conditions of poor illumination. He
+retains the ability to distinguish color and detail under these conditions.</p>
+</li>
+<li>
+<p>Weapon Familiarity: Gnomes may treat gnome hooked hammers as martial weapons 
+rather than exotic weapons.</p>
+</li>
+<li>
+<p>+2 racial bonus on saving throws against illusions: Gnomes are
+innately familiar with illusions of all kinds.</p>
+</li>
+<li>
+<p>Add +1 to the Difficulty Class for all saving throws against illusion spells cast by gnomes.
+Their innate familiarity with these
+effects make their illusions more difficult to see through. This
+adjustment stacks with those from similar effects, such as the
+Spell Focus feat.</p>
+</li>
+<li>
+<p>+1 racial bonus on attack rolls against two types of creatures from the Favored 
+Enemies subtable under the Ranger class: Gnomes battle practice special techniques 
+for fighting creatures they encounter frequently.</p>
+</li>
+<li>
+<p>+4 dodge bonus to Armor Class against monsters of the giant type (such as ogres, trolls, and hill giants): This bonus represents
+special training that gnomes undergo, during which they learn
+tricks that previous generations developed in their battles with
+giants. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as
+when it's caught <a href="../basic/abilitiesAndConditions.html#flat-footed" style="color: rgb(87, 158, 182);">flat-footed</a>, it loses its dodge bonus,
+too.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#perception" style="color: rgb(87, 158, 182);">Perception</a> checks: Gnomes have keen senses.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#craft" style="color: rgb(87, 158, 182);">Craft</a> (alchemy) checks: A gnome's sensitive
+nose allows him to monitor alchemical processes by smell.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Gnome. In addition, a gnome can speak with a
+burrowing mammal (a badger, fox, rabbit, or the like, see below). This ability is 
+innate to gnomes. See the speak with animals spell description.</p>
+</li>
+<li>
+<p>Spell-Like Abilities: 1/day&mdash;speak with animals (burrowing mammal only, 
+duration 1 minute). A gnome with a Charisma score of at least 10 also
+has the following spell-like abilities: 1/day&mdash;dancing lights, ghost sound, 
+prestidigitation. Caster level 1st; save DC 10 + gnome's Cha
+modifier + spell level.</p>
+</li>
+</ul>
+
+<h3><a id="goblins" name="goblins"></a>GOBLINS</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/goblin.jpg" class="goblin" />
+<p class="initial">Other races have long histories, ancient cultures, and 
+a deep pride in what they have accomplished. Goblins have short memories, 
+destructive impulses, and an enthusiastic optimism towards the inadvisable
+and impossible.</p>
+<p><b>Personality</b>: Goblins are an extremely proactive species, taking 
+opportunity as it comes and wasting no time. Unfortunately, the opportunities
+they look for are the chances to make the most of (and often endanger) their 
+short lives. Goblins are quick to leap into danger and are often disconcertingly 
+cavalier about injury and death, whether it be their own or others. They are 
+not, however, unfeeling, and the loyalty and love of a goblin is said to be as
+precious as all the gold in the Dwarven peaks. Goblins do not trust often, but 
+when they do, they do it like everything else in life: with their whole being.</p>
+<p><b>Physical Description</b>: Hovering around three feet tall, goblins are
+half the size of many of the other races, and they weigh less than 40 pounds. 
+Goblin arms are uniquely long, and the species typically runs on all fours at 
+surprising speeds.
+Goblin skin tone ranges from yellow to moss, and those with hair grow it in 
+any shade. All have needle-like teeth, wild eyes, and an inability to stay still.
+Goblins have no standard of dress, preferring instead to mix and match clothing, 
+rarely of the appropriate size and rarely worn correctly. The one art universally 
+mastered by the goblin tribes is that of the tattoo, and many tattoo infants in 
+such a way that the markings only become coherent when the child is grown to its full size
+(which takes only a few years; goblins rarely live to 20).</p>
+<p><b>Relations</b>: Goblins are not generally highly regarded, even in those places and
+among those races that don't dislike them. As a species, they tend to be the butt of the 
+joke, which isn't at all helped by the fact that they generally prove the stereotypes right. 
+Dwarves and elves often look down on the goblins, whose attention (and life-) span rarely allows the 
+sort of labor these races most value. Kobolds are perplexed how the most similarly sized race can 
+have such a lack of self-preservation. The drow often appreciate the straightforward goblins, and the
+longest and shortest lived races are the most common friends with one another.</p>
+<p><b>Goblin Lands</b>: Goblins live all over the empire, mostly wherever living is tough. Neither 
+farmers nor traders, goblins thrive in inhospitable lands mostly because they never take the time 
+to realize how impossible living there is. The only requirements for a goblin civilization is access 
+to water and access to dangerous animals to try to ride.</p>
+<p><b>Religion</b>: Goblins grudgingly accept the Five Gods as they accept all trappings of civilization,
+but their race also venerates Maglubiyet, a fabled goblin who rode the Tarrasque for almost a full minute 
+before being shaken off, stomped, and eaten. So impressed were the goblins that their universal adoration 
+inspired deity in the soul of the brave fool.</p>
+<p><b>Language</b>: Goblins speak Goblin, a language of astounding complexity, with eleven genders and seventeen
+grammatical cases. They master this within a few months of their births, and then proceed to misuse and reinvent it 
+for the rest of their lives. Those poor languages that a goblin learns in its life are subject to the same irreverance
+and creativity.</p>
+<p><b>Names</b>: Goblin tribes often engage in light wordplay in their naming schemes, such that when travelers come 
+upon them, they can rattle of their names and see confusion. Relying on rhyme, assonance, and alliteration, each name 
+is distinct and yet indistinguishable from the others when presented in a swift bundle. Most tribes also have an occasional
+name out of place, usually of unusual length and a notable epithet. Ownership of such a name is coveted, and it frequently 
+is traded around the tribe based on feats of bravery.</p>
+<p><i>Male Names</i>: Hot, Tot, Zin, Zod, Pik, Snik, the Dreaded Ichabod</p>
+<p><i>Female Names</i>: Fie, Fly, Jin, Jod, Lun, Lod.</p>
+
+<h5>GOBLIN RACIAL TRAITS</h5>
+
+<ul>
+<li>
+<p>Small: As a Small creature, a goblin gains a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on <a href=
+"../skills/skillsAll.html#stealth" style="color: rgb(87, 158, 182);">Stealth</a> checks, but he uses smaller weapons than medium races use, and his lifting and carrying
+limits are three-quarters of those of a Medium character.</p>
+</li>
+<li>
+<p>Type: Goblins are humanoids with the goblinoid subtype.</p>
+</li>
+<li>
+<p>Scamper!: Despite being Small, a goblin's base land speed is 30 feet.</p>
+</li>
+<li><a id="goblin-darkvision" name="goblin-darkvision"></a>
+<p>Darkvision: Goblins can see in the dark up to 60 feet. Darkvision is 
+black and white only, but it is otherwise like normal sight, and 
+goblins can
+function just fine with no light at all.</p>
+</li>
+<li>
+<p>Betcha I Can Ride Whatever That Is: +4 racial bonus on Ride checks. Goblins pride themselves on their ability
+to ride anything that moves, whether or not the creature wants to be ridden.</p>
+</li>
+<li>
+<p>Unwavering Antics: A goblin receives the Endurance feat automatically, even 
+if he does not meet the prerequisites. </p>
+</li>
+<li>
+<p>
+Light Sleeper: Goblins may make Perception checks for sounds while 
+asleep with no penalty.</p>
+</li>
+<li>
+<p>Itchy Dagger Finger: Goblins gain a +2 racial modifier to initiative.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Goblin.</p>
+</li>
+</ul>
+
+<h3><a id="halflings" name="halflings"></a>HALFLINGS</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/halfling.jpg" class="halfling" />
+<p class="initial">Halflings are clever, capable opportunists. Halfling
+individuals and clans find room for themselves
+wherever they can. Often they are strangers and
+wanderers, and others react to them with suspicion
+or curiosity. Depending on the clan, halflings might
+be reliable, hard-working (if clannish) citizens, or
+they might be thieves just waiting for the
+opportunity to make a big score and disappear in the
+dead of night. Regardless, halflings are cunning,
+resourceful survivors.</p>
+<p><b>Personality</b>: Halflings prefer trouble to
+boredom. They are notoriously curious.
+Relying on their ability to survive or
+escape danger, they demonstrate
+a daring that many larger
+people can't match. Halflings clans are
+nomadic, wandering wherever circumstance
+and curiosity take them. Halflings enjoy wealth
+and the pleasure it can bring, and they tend to spend gold as
+quickly as they acquire it.
+Halflings are also famous collectors. While more orthodox
+halflings may collect weapons, books, or jewelry, some collect such
+objects as the hides of wild beasts - or even the beasts themselves.
+Wealthy halflings sometimes commission adventurers to retrieve
+exotic items to complete their collections.</p>
+<p><b>Physical Description</b>: Halflings stand about 3 feet tall and usually
+weigh between 30 and 35 pounds. Their skin is ruddy, their hair
+black and straight. They have brown or black eyes. Halfling men
+often have long sideburns, but beards are rare among them and
+mustaches almost unseen. They like to wear simple, comfortable,
+and practical clothes. A halfling reaches adulthood at the age of 20
+and generally lives into the middle of her second century.</p>
+<p><b>Relations</b>: Halflings try to get along with everyone else. They are
+adept at fitting into a community of kobolds, dwarves, elves, orcs, or
+gnomes and making themselves valuable and welcome. </p>
+<p><b>Halfling Lands</b>: Halflings are often said to have no lands of their own.
+This isn't truly the case, however. Instead, as welcoming hosts, their native 
+lands now serve as the more cosmopolitan hearts of the Empire. Rare is the 
+great city not built up from what was originally a halfling village. 
+They do not see this as loss or appropriation, as halfling communities are known for
+picking up and moving en masse to some place that offers a new
+opportunity, such as a new mine that has just opened, or to a land
+where a devastating war has made skilled workers hard to find. If
+these opportunities are temporary, the community may pick up and
+move again once the opportunity is gone, or once a better one
+presents itself. Some halfling communities, on the other hand, take
+to traveling as a way of life, driving wagons or guiding boats from
+place to place, and maintaining no permanent home. Whether cities spring 
+up in their wake is of no concern to such travelers.</p>
+<p><b>Religion</b>: In their love for the stranger and care for others, 
+halflings are natural worshippers of the Five Gods. In addition, the halfling creator deity is
+Yondalla, the Blessed One, protector
+of the halflings. Yondalla promises
+blessings and protection to those
+who heed her guidance, defend their
+clans, and cherish their families.</p>
+<p><b>Language</b>: Halflings speak their
+own language, which uses the
+Common script. They write very little
+in their own language so, unlike
+dwarves, elves, and gnomes, they don't
+have a rich body of written work. The halfling
+oral tradition, however, is very strong. While the
+Halfling language isn't secret, halflings are loath
+to share it with others. Almost all halflings speak
+Common, since they use it to deal with the
+people in whose land they are living or through which they
+are traveling.</p>
+<p><b>Names</b>: A halfling has a given name, a family name, and
+possibly a nickname. It would seem
+that family names are nothing
+more than nicknames that stuck
+so well they have been passed
+down through the generations.</p>
+<p><i>Male Names</i>: Alton, Beau, Cade,
+Eldon, Garret, Lyle, Milo, Osborn,
+Roscoe, Wellby.</p>
+<p><i>Female Names</i>: Amaryllis,
+Charmaine, Cora, Euphemia, Jillian, Lavinia, Lidda, Merla, Portia,
+Seraphina, Verna.</p>
+<p><i>Family Names</i>: Brushgather, Goodbarrel, Greenbottle, Highhill,
+Hilltopple, Leagallow, Tealeaf, Thorngage, Tosscobble, Underbough.</p>
+
+<h5>HALFLING RACIAL TRAITS</h5>
+
+<ul>
+<li>
+<p class="initial">Small: As a Small creature, a halfling gains a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on <a href=
+"../skills/skillsAll.html#stealth" style="color: rgb(87, 158, 182);">Stealth</a> checks, but she uses smaller weapons than medium races use, and her lifting and carrying
+limits are three-quarters of those of a Medium character.</p>
+</li>
+<li>
+<p>Halfling base land speed is 20 feet.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#athletics" style="color: rgb(87, 158, 182);">Athletics</a> checks:
+Halflings are agile, surefooted, and athletic.</p>
+</li>
+<li>
+<p>+1 racial bonus on all saving throws: Halflings
+are surprisingly capable of avoiding mishaps.</p>
+</li>
+<li>
+<p>+2 morale bonus on saving throws against fear. This bonus stacks with the halfling's +1 bonus on saving throws in general.</p>
+</li>
+<li>
+<p>+1 racial bonus on attack rolls with thrown weapons and slings: Throwing and
+slinging stones is a universal sport among
+halflings, and they develop especially
+good aim.</p>
+</li>
+<li>
+<p>+2 racial bonus on <a href="../skills/skillsAll.html#perception" style="color: rgb(87, 158, 182);">Perception</a> checks:
+Halflings have keen ears.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Halfling.</p>
+</li>
+</ul>
+
+<h3><a id="kobolds" name="kobolds"></a>KOBOLDS</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/kobold.jpg" class="kobold" />
+<p class="initial">Kobolds are short, reptilian humanoids with an abiding dedication to their communities. 
+Related to the ancient and sometimes noble race of the dragons, kobolds conduct themselves with all the 
+gravity of a great wyrm, condensed into a frame no large than that of an orcish toddler.</p>
+<p><b>Personality</b>: Kobolds are raised with pride in their draconic heritage, but are admonished to see 
+it as a holy burden. As the dragons were once, according to kobold lore, the caretakers of the lands, the kobolds 
+were created to serve as the caretakers of the community. While not impractical, kobold culture is more focused 
+on abstract and spiritual needs than those of the physical world, and they produce little for trade and profit.</p>
+<p>Kobolds have a varied diet, striving to maintain a balance
+between plant and meat. Any slain creature, they seek to use in a way which honors the role it played in its 
+environment, and they waste nothing. They spend much of their time engaged in work vital to their clan, working 
+to care for the group as a whole. Every kobold also bears responsibility for continuing the Endless Service, a 
+cleansing ritual to keep the Empire in the good graces of the Five Gods.</p>
+<p><b>Physical Description</b>: A kobold's scaly skin generally ranges from dark rusty brown to a rusty
+black color, but scales in any of the colors common to dragons occasionally appear. She has reflective eyes. Her tail is nonprehensile.
+Kobolds tend towards thick, well-adorned clothing, favoring metallic shades reminiscent of the dragons.</p>
+<p>A kobold is 2 to 2-1/2 feet tall and weighs 30 to 35 pounds. The females are slightly larger than the males.</p>
+<p><b>Relations</b>: Kobolds are closest with the lizardfolk, whom they see taking on the role of the dragons in 
+care of the land. They honor the drow storytellers and orcish scholars, who are similarly inclined towards holy
+contemplation and understanding. Dwarves and elves are often seen as materialistic by kobolds, and goblins are 
+thought to be blasphemous in the disregard they hold for the life the gods so lovingly granted them.</p>
+<p><b>Kobold Lands</b>: Kobolds live in dark places, usually underground locations and
+overgrown forests. Native to the dark, they use light only in their rituals. Kobolds have no history of imperial 
+agriculture, relying instead on a careful curation of their homes to encourage food-bearing plants and the proliferation 
+of prey animals. Wherever a forest suddenly grows rich in food, kobolds are near.</p>
+<p><b>Religion</b>: A solemn race, kobolds serve the Five Gods with perhaps the most 
+pomp and circumstance of all the Empire's races. They also reserve a portion of their 
+worship for Kurtulmak, who created kobolds from the discarded scales of the first dragons. In a world where even 
+dragons could be monsters, kobolds are charged to restore harmony to the world.</p>
+<p><b>Language</b>: Kobolds speak Draconic, the ancient language of dragons. The kobold dialect of draconic uses 
+significant reduplication, with exact reduplication emphasizing realness or purity, and rhyming reduplication 
+demonstrating instead ephemerality and change of things. This takes adjustment for speakers of scholarly or 
+lizardfolk Draconic, but is no real hurdle to communication. </p>
+<p><b>Names</b>: Because of the purity and "self-ness" expressed by exact reduplication, most kobold names utilize it. 
+Some prefer to rely on ablaut reduplication because of the gravity it expresses. 
+Kobold names are never derived from common nouns, as they would not 
+then be true-in-themselves. A name, for a kobold, is a name precisely because it lacks meaning.</p>
+<p><i>Male Names</i>: Tek-Tek, Vic-Vic, Zik-Zuk.</p>
+<p><i>Female Names</i>: Adse-Adse, Mok-Mok, Yib-Yob</p>
+
+
+<h5>KOBOLD RACIAL TRAITS</h5>
+<ul>
+<li>
+<p class="initial">Humanoid (dragonblood, reptilian): Kobolds are humanoids with the dragonblood and reptilian subtypes. For all effects related to race, a kobold is considered a dragon.</p>
+</li>
+<li>
+<p>Small: As a Small creature, a kobold gains a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on <a href=
+"../skills/skillsAll.html#stealth" style="color: rgb(87, 158, 182);">Stealth</a> checks, but she uses smaller weapons than medium races use, and her lifting and carrying
+limits are three-quarters of those of a Medium character.</p>
+</li>
+<li>
+<p>A kobold's base land speed is 20 feet.</p>
+</li>
+<li>
+<p>A kobold has a +1 natural armor bonus.</p>
+</li>
+<li>
+<p>Darkvision: Kobolds can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight. Kobolds can function just fine with no light at all.</p>
+</li>
+<li>
+<p>Natural Weapons: Kobolds have two primary claw attacks that deal 1d3 points of slashing damage plus Strength bonus, and a secondary bite attack that deals 1d3 points of piercing damage plus 1/2 Strength bonus. Despite possibly being the weakest reptilian humanoid, kobolds retain a connection to their feral nature.</p>
+</li>
+<li>
+<p>Slight Build: The physical stature of kobolds lets them function in many ways as if they were one size category smaller. Whenever a kobold is subject to a size modifier or special size modifier for an opposed check (such as Stealth), the kobold is treated as one size smaller if doing so is advantageous to the character. A kobold is also considered to be one size smaller when "squeezing" through a restrictive space. A kobold can use weapons designed for a creature one size smaller without penalty. However, the space and reach of a kobold remain those of a creature of their actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject's size category.</p>
+</li>
+<li>
+<p>Weapon Proficiency: Kobolds receive the Martial Weapon Proficiency feats for the heavy pick and light pick as bonus feats. Kobolds are born and bred miners, regardless of their actual profession, allowing them to easily wield these weapons.</p>
+</li>
+<li>
+<p>Weapon Familiarity: Kobolds may treat greatpicks as martial weapons, rather than exotic weapons.</p>
+</li>
+<li>
+<p>All kobolds add Craft (trapmaking) to their list of class skills.</p>
+</li>
+<li>
+<p>Racial Skills: A kobold character has a +2 racial bonus on <a style="color: rgb(87, 158, 182);" href="../skills/skillsAll.html#craft">Craft</a>
+(trapmaking), <a style="color: rgb(87, 158, 182);" href="../skills/skillsAll.html#profession">Profession</a> (miner), and <a style="color: rgb(87, 158, 182);"
+href="../skills/skillsAll.html#search">Search</a> checks.</p>
+</li>
+<li>
+<p>Light Sensitivity: Abrupt exposure to bright light (such as sunlight or a daylight spell) dazzles kobolds for 1 minute.</p>
+</li>
+<li>
+<p>Automatic Languages: Common and Draconic. </p>
+</li>
+</ul>
+
+<h3><a id="lizardfolk" name="lizardfolk"></a>LIZARDFOLK</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/lizardfolk.jpg" class="lizardfolk" />
+<p class="initial">Lizardfolk are often-reclusive reptilian humanoids that 
+often prefer to live and let live.</p>
+<p><b>Personality</b>: Lizardfolk tend to be sparing with their speech, preferring careful action. 
+They spend their time maintaining the waterways, swamps, and other environments in which they live, 
+concerning themselves with balance more than with what would profit them. Friendly to travelers 
+who do no harm, they are nonetheless neither gregarious nor personable. They will help and expect 
+the same, but prefer to live in isolation. Indeed, lizardfolk do not even live in family groups, 
+and when their young hatch, their upbringing is done by whichever lizardfolk are nearby, teaching 
+through example regardless of parentage.</p> 
+<p><b>Physical Description</b>: Although they are omnivores, lizardfolk prefer meat; 
+their peculiar biology allows them to consume foods past the point when other races
+would be able to. Lizardfolk do not have a taboo against eating the flesh of intelligent 
+beings, but generally defer to the wishes of the deceased in such matters.</p>
+<p>Lizardfolk do not have a pronounced material culture, eschewing tools and implements 
+except where there is no substitute. This is why they rarely go clothed, though thanks 
+to their reptillian biology, this causes little scandal among the mammal-dominated 
+citizens of the Empire. Lizardfolk who advance in roles with uniforms do not begrudge 
+them, however, and many well-regarded lizardfolk in the cities remain clothed most of the time.</p>
+<p>A lizardfolk is usually 6 to 7 feet tall with green, gray, or brown
+scales. Females are significantly larger than males. Their tails are used for balance and are 3 to 4 feet long. A lizardfolk
+can weigh from 200 to 250 pounds.</p>
+<p><b>Relations</b>: Lizardfolk feel a draconic kinship with the kobolds, though they don't respect 
+the ritual focus of kobold lives. Rather, they admire the care the little ones take of the land. 
+They similarly see elves and halflings as respectable for how they 
+care for their homes. They are suspicious of dwarven industry, but don't much care about goblins, who 
+for all their destructiveness do little to hurt the earth itself.</p>
+<p><b>Lizardfolk Lands</b>: Most tribes live in swamps or along rivers,
+ but about a third of the population
+lives in underwater air-filled caves. In isolated areas
+they survive by fishing, gathering, and scavenging,
+while those that live near other humanoids make
+trade for food, and supplies.</p>
+<p><b>Religion</b>: Lizardfolk rejoice in the peace and prosperity brought by the 
+Five Gods, and many serve them exclusively. They sometimes also pay homage to their
+creator deity, Essylliss, whose chief concern is the wellbeing of his
+charges and the purity of water.</p>
+<p><b>Language</b>: Lizardfolk speak a hissing draconic without the reduplication of their kobold 
+bretheren. Indeed, among lizardfolk, abbreviation is an art. Why use three syllables when one will do? 
+They extend this practice to the other languages they learn, and communicating with a lizardfolk can be 
+a trying task for the unacclimated.</p>
+<p><b>Names:</b>: Lizardfolk names are sibilant and long. These are never shortened, as respect for all 
+beings includes respect for their titles. This may also be why lizardfolk rarely use proper names when speaking
+with others.</p>
+<p><i>Male Names</i>: Asheshilessith, Blissithshissish, Lessithishuass, Sefsleshithseh.</p>
+<p><i>Female Names</i>: Ishashuhslin, Lishalsashlith, Othselsivishli, Ysthillisithsllin</p>
+
+<h5>LIZARDFOLK RACIAL TRAITS</h5>
+<ul>
+<li>
+<p class="initial">Medium size.</p>
+</li>
+<li>
+<p>A lizardfolk's base land speed is 30 feet.</p>
+</li>
+<li>
+<p>Weapon and Armor Proficiency: A lizardfolk is automatically proficient with simple weapons and shields.</p>
+</li>
+<li>
+<p>+1 natural armor bonus.</p>
+</li>
+<li>
+<p>Natural Weapons: 2 claws (1d4) and bite (1d4).</p>
+</li>
+<li>
+<p>Hold Breath: A lizardfolk can hold its breath for a number of rounds equal to four times its Constitution score before it risks drowning.</p>
+</li>
+<li>
+<p>Strong Stomach: A lizardfolk can consume raw meat or spoiled food without trouble, so long as the food is not poisonous. She also receives a +2 bonus on saving throws to resist the effects of consumed poisons.</p>
+</li>
+<li>
+<p>Automatic Languages: Common, Draconic.</p>
+</li>
+</ul>
+
+
+<h3><a id="orcs" name="orcs"></a>ORCS</h3>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td class="line"></td>
+</tr>
+</tbody>
+</table>
+<img src="../resource/images/races/orc.jpg" class="orc" />
+<p class="initial">Slow to anger and unflinching in anger, these enormous people do nothing halfway.</p>
+<p><b>Personality</b>: Perhaps as a consequence of their enormous size and strength, orcs are a deliberate race. 
+Rather than act in haste or react in anger, an orc usually takes his time to consider the circumstances. It is 
+not uncommon for an orc to bring up an offense for the first time a week after the fact, only now ready to 
+discuss his feelings and seek to repair the damage. This race is therefore naturally inclined to scholarship,
+and though orcish debates try the patience of even the drow, their steady stewardship of the histories and 
+mysteries of the Empire are respected by all.</p>
+<p><b>Physical Description</b>: An orc's hair usually is black. He has lupine ears and reddish eyes.
+Orcs prefer wearing vivid colors that many other races would consider
+ostentatious, such as blood red, mustard yellow, yellow-green,
+and deep purple. Their equipment is meticulously kept. An adult
+male orc can reach over 7 feet tall and can weigh 350 pounds--or more!.
+Females are slightly smaller.</p>
+<p><b>Relations</b>: Orcs often feel a natural kinship with kobolds, whom they respect as creatures with a 
+similar regard for careful action. For the exact opposite reason, they often have difficulty with goblins, 
+for whom patience and consideration are foreign concepts (or possibly impossible; the orcish debate on the 
+nature of goblins is a long and unfinished one). They respect the craftspersonship of the elves and dwarves, 
+but hold gnomish work in suspicion, due to the race's well-attested penchant for trickery.</p>
+<p><b>Orc Lands</b>: While prized by the Empire for their strength in arms, orcs tend to occupy the peaceful 
+central and urban areas of the land. It is among the city streets, between libraries and universities that 
+they are most commonly found.</p>
+<p><b>Religion</b>: Orcs worship the Five Gods with the same carefully considered care that they do anything 
+else. They also hold reverence for Gruumsh One-Eye, their creator deity. Gruumsh traded one of his eyes, which 
+held the power of discernment, to the keeper of the Well of Knowledge that he might drink from it. He does not 
+demand similar sacrifice from his people, but encourages them to follow his example and to go to lengths to 
+seek out that which is hidden.</p>
+<p><b>Language</b>: The Orcish language is one of long, melodious vowels and deep, throaty consonants. Those 
+foreign to it can mistake the mood behind the speech, as the tonal nature of the tongue can seem more charged
+than other languages. Orcs often learn other languages where they can, though they often prefer breadth to 
+depth.</p>
+<p><b>Names</b>: Orc names are of ancient origin, reaching back beyond the days even they can find lore about. 
+It is commonly held as a blessing to be given an old name, that it might inspire and connect the living with 
+the past. While harsh phonetically, orcish names are seen as marks of erudition.</p>
+<p><i>Male Names</i>: Besk, Durth, Fang, Gothog, Harl, Kesk, Orrusk, Tharag, Thog, Ugurth</p>
+<p><i>Female Names</i>: Betharra, Creske, Edarreske, Duvaega, Neske, Orvaega, Varra, Yeskarra</p>
+<h5>ORC RACIAL TRAITS</h5>
+<ul>
+<li>
+<p class="initial">Medium size.</p>
+</li>
+<li>
+<p>An orc's base land speed is 30 feet.</p>
+</li>
+<li>
+<p>Darkvision out to 60 feet.</p>
+</li>
+<li>
+<p>Orcish Determination: An orc has a +2 racial bonus on saving throws against fear affects and a +1 against enchantment effects.</p>
+</li>
+<li>
+<p>Powerful Build: The physical stature of orcs lets them function in many ways as if they were one size category larger. Whenever an orc is subject to a size modifier or special size modifier for an opposed check (such as a grapple check), the orc is treated as one size larger if doing so is advantageous to the character. In addition, an orc counts as one size larger to determine how different special abilities affect them (such as improved grab or swallow whole). However, the space and reach of an orc remain those of a creature of their actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject's size category.</p>
+</li>
+<li>
+<p>Light Sensitivity: Abrupt exposure to bright light (such as sunlight or a daylight spell) dazzles orcs for 1 minute.</p>
+</li>
+<li>
+<p>Automatic Languages: Common, Orc.</p>
+</li>
+</ul>
+
+
+</td>
+</tr>
+</table>
+</body>
+</html>
